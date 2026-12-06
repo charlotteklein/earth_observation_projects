@@ -21,4 +21,4 @@ Thumbs.db
 desktop.ini
 
 # Data files
-.data/
+data/*
