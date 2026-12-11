@@ -22,3 +22,7 @@ desktop.ini
 
 # Data files
 data/*
+final_outputs/*
+
+# html
+charlotte.klein.html
